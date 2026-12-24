@@ -22,7 +22,9 @@
 
 <details>
  <summary><b>what i've been listenin' to 🎶</b></summary>
+ 
   ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=222bzakdxxgx2ctwofadyhxxq)
+  
   </details>
   
 <details>
