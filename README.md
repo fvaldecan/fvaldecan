@@ -22,8 +22,7 @@
 
 <details>
  <summary><b>what i've been listenin' to 🎶</b></summary>
-  
-![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=222bzakdxxgx2ctwofadyhxxq&count=3) 
+  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=222bzakdxxgx2ctwofadyhxxq)
   </details>
   
 <details>
